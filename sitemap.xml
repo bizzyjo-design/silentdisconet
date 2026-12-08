@@ -1,10 +1,237 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://bizzyjo-design.github.io/silentdisconet/apps/</loc></url>
   <url><loc>https://bizzyjo-design.github.io/silentdisconet/lettilo/</loc></url>
-  <url><loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/</loc></url>
-  <url><loc>https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/</loc></url>
-  <url><loc>https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/</loc></url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/pt/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/sv/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/no/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/da/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/fi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/lettilo/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/unlatch/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+  </url>
+  <url>
+    <loc>https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/nl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bizzyjo-design.github.io/silentdisconet/discover/donttouch/"/>
+  </url>
   <url><loc>https://bizzyjo-design.github.io/silentdisconet/buy/lettilo/</loc></url>
   <url><loc>https://bizzyjo-design.github.io/silentdisconet/buy/unlatch/</loc></url>
   <url><loc>https://bizzyjo-design.github.io/silentdisconet/buy/donttouch/</loc></url>
