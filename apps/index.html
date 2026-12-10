@@ -51,7 +51,7 @@
     .lettilo h2,.unlatch h2 { font-family: Georgia,serif; letter-spacing: .05em; }
     .card .requirement { font-size: .76rem; color: #bfb6c2; margin-top: 10px; margin-bottom: 0; text-align: center; }
     details { margin-top: 18px; padding-top: 15px; border-top: 1px solid #ffffff24; }
-    #lettilo details[hidden] { display: none !important; }
+    #lettilo details[hidden], #donttouch details[hidden] { display: none !important; }
     summary { min-height: 34px; padding-bottom: 4px; color: #e9e4ed; font-size: .82rem; font-weight: 650; cursor: pointer; }
     .film { margin: 14px 0 0; }
     video { display: block; width: 100%; max-width: 280px; aspect-ratio: 9 / 16; max-height: 500px; margin: 0 auto; background: #08080b; border-radius: 12px; }
@@ -145,7 +145,7 @@
         </ul>
         <a class="btn" href="../buy/donttouch/" data-copy="donttouchBuy">Koop DON’T TOUCH</a><p class="extra-info"><a href="../discover/donttouch/">More about DON’T TOUCH / Meer informatie</a></p><p class="extra-info static-languages"><a lang="en" href="../discover/donttouch/">English</a> · <a lang="nl" href="../discover/donttouch/nl/">Nederlands</a> · <a lang="de" href="../discover/donttouch/de/">Deutsch</a> · <a lang="fr" href="../discover/donttouch/fr/">Français</a> · <a lang="es" href="../discover/donttouch/es/">Español</a></p>
         <p class="requirement" data-copy="donttouchInternet">Internetverbinding nodig voor alle spelers.</p>
-        <details>
+        <details hidden>
           <summary data-copy="donttouchWatch">Bekijk de promofilm · 22 sec</summary>
           <figure class="film">
             <video controls playsinline preload="none" data-src="https://static.metricool.com/planner/202611/7737402-file-773436342231223194.mp4" aria-label="DON’T TOUCH promofilm" data-label="donttouchVideoLabel"></video>
@@ -369,19 +369,21 @@
           video.load();
         }
       }
-      // Only the Dutch V6 LETTILO film is currently approved for its own language.
-      function updateLettiloVideoVisibility(language) {
-        const details = document.querySelector('#lettilo details');
-        const video = details.querySelector('video');
+      // Keep the approved Dutch films off other-language sales pages until native language QA passes.
+      function updateDutchFilmVisibility(language) {
         const showDutchFilm = language === 'nl';
-        details.hidden = !showDutchFilm;
-        if (!showDutchFilm) {
-          details.open = false;
-          video.pause();
-          if (video.hasAttribute('src')) {
-            video.removeAttribute('src');
-            video.preload = 'none';
-            video.load();
+        for (const app of ['lettilo', 'donttouch']) {
+          const details = document.querySelector('#' + app + ' details');
+          const video = details.querySelector('video');
+          details.hidden = !showDutchFilm;
+          if (!showDutchFilm) {
+            details.open = false;
+            video.pause();
+            if (video.hasAttribute('src')) {
+              video.removeAttribute('src');
+              video.preload = 'none';
+              video.load();
+            }
           }
         }
       }
@@ -402,7 +404,7 @@
           detailsLink.href = '../discover/'+app+'/'+(language==='en'?'':language+'/');
         }
         updateUnlatchVideo(language);
-        updateLettiloVideoVisibility(language);
+        updateDutchFilmVisibility(language);
         if (updateUrl) {
           const url = new URL(location.href);
           url.searchParams.set('lang', language);
