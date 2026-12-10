@@ -393,7 +393,10 @@
         document.querySelector('[data-copy=lettiloTry]').href = '../lettilo/?lang=' + localTrial;
         for (const [app,key] of [['lettilo','lettiloBuy'],['unlatch','unlatchBuy'],['donttouch','donttouchBuy']]) {
           document.querySelector('[data-copy='+key+']').href = '../buy/'+app+'/?lang='+language;
-          document.querySelector('#'+app+' .extra-info a').href = '../discover/'+app+'/'+(language==='en'?'':language+'/');
+          const detailsLink = document.querySelector('#'+app+' .extra-info a');
+          const label = {nl:'Meer over',en:'More about',fr:'En savoir plus sur',de:'Mehr über',es:'Más información sobre'};
+          detailsLink.textContent = label[language]+' '+({lettilo:'LETTILO',unlatch:'UNLATCH',donttouch:'DON’T TOUCH'})[app];
+          detailsLink.href = '../discover/'+app+'/'+(language==='en'?'':language+'/');
         }
         updateUnlatchVideo(language);
         updateLettiloVideoVisibility(language);
