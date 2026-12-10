@@ -99,7 +99,7 @@
       const provider=u.searchParams.get('pt')||APPLE_PROVIDER_TOKEN;
       if(provider) {
         u.searchParams.set('pt',provider);
-        u.searchParams.set('ct',[tracking.utm_source,tracking.utm_campaign,lang].join('_').slice(0,40));
+        u.searchParams.set('ct',[tracking.utm_source,tracking.utm_campaign,lang].join('_').slice(0,30));
       }
     }
     return u.href;
