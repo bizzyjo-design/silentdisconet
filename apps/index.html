@@ -64,7 +64,9 @@
     @media (max-width: 360px) { body { padding-inline: 12px; } .card { padding-inline: 18px; } .brand { font-size: .8rem; } }
     @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
   .extra-info{margin:8px 0 0!important;font-size:.76rem!important;text-align:center}.extra-info a{color:#d5dae9}
+.quick-buy{margin:12px 0 20px;padding:14px;border:1px solid #ffffff35;border-radius:20px;background:#ffffff0b}.quick-buy p{margin:0 0 10px;text-align:center;color:#e5dfeb;font-size:.86rem}.quick-buy div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.quick-buy a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 6px;border-radius:12px;background:#f6f3ed;color:#17121d;font-size:.78rem;font-weight:900;text-align:center;text-decoration:none}.quick-buy a:focus-visible{outline:3px solid #f5cc79;outline-offset:3px}
 </style>
+<script defer src="../purchase-links.js"></script>
 </head>
 <body>
   <main class="wrap">
@@ -78,6 +80,7 @@
         <button type="button" data-lang="es" aria-label="Español" aria-pressed="false">ES</button>
       </div>
     </div>
+    <nav class="quick-buy" aria-label="App Store / Google Play"><p data-purchase-title>Direct naar de winkel · kies je app</p><div><a href="../buy/lettilo/">LETTILO</a><a href="../buy/unlatch/">UNLATCH</a><a href="../buy/donttouch/">DON’T TOUCH</a></div></nav>
     <header class="hero">
       <p class="eyebrow" data-copy="platforms">Voor iPhone en Android</p>
       <h1><span data-copy="headline1">Even puzzelen.</span><br><span data-copy="headline2">Of samen lachen.</span></h1>
