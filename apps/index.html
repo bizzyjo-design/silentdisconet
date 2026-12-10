@@ -211,7 +211,7 @@
     "lettiloBenefit2": "Spiele offline, wann es dir passt.",
     "lettiloBenefit3": "Keine Werbung. Kein Konto nötig.",
     "lettiloBuy": "LETTILO kaufen",
-    "lettiloTry": "Kostenloses Rätsel spielen (auf Englisch)",
+    "lettiloTry": "Kostenlos auf Deutsch spielen",
     "lettiloWatch": "Promo ansehen · 10 Sek.",
     "lettiloVideoLabel": "LETTILO-Promo auf Niederländisch",
     "lettiloCaption": "Sieh den Buchstabentausch in Aktion. Dieses Video ist auf Niederländisch.",
@@ -258,7 +258,7 @@
     "lettiloBenefit2": "Jouez hors ligne, quand vous le souhaitez.",
     "lettiloBenefit3": "Sans publicité. Sans compte.",
     "lettiloBuy": "Acheter LETTILO",
-    "lettiloTry": "Essayer une énigme gratuite (en anglais)",
+    "lettiloTry": "Jouer gratuitement en français",
     "lettiloWatch": "Voir la vidéo · 10 s",
     "lettiloVideoLabel": "Vidéo promotionnelle de LETTILO en néerlandais",
     "lettiloCaption": "Découvrez les échanges de lettres en action. Cette vidéo est en néerlandais.",
@@ -305,7 +305,7 @@
     "lettiloBenefit2": "Juega sin conexión, cuando quieras.",
     "lettiloBenefit3": "Sin anuncios. Sin cuenta.",
     "lettiloBuy": "Comprar LETTILO",
-    "lettiloTry": "Prueba gratis un puzle (en inglés)",
+    "lettiloTry": "Jugar gratis en español",
     "lettiloWatch": "Ver el vídeo · 10 s",
     "lettiloVideoLabel": "Vídeo promocional de LETTILO en neerlandés",
     "lettiloCaption": "Mira cómo se intercambian las letras. Este vídeo está en neerlandés.",
@@ -389,7 +389,8 @@
         copyNodes.forEach(node => { node.textContent = translations[node.dataset.copy] || dutch[node.dataset.copy]; });
         labelNodes.forEach(node => { node.setAttribute('aria-label', translations[node.dataset.label] || dutch[node.dataset.label]); });
         document.querySelectorAll('[data-lang]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === language)));
-        document.querySelector('[data-copy=lettiloTry]').href = '../lettilo/?lang=' + (language === 'nl' ? 'nl' : 'en');
+        const localTrial = !updateUrl && language === 'en' && !supportedLanguages.includes(requestedLanguage) && ['pt','sv','nb','no','nn','da','fi'].includes(browserLanguage) ? browserLanguage : language;
+        document.querySelector('[data-copy=lettiloTry]').href = '../lettilo/?lang=' + localTrial;
         for (const [app,key] of [['lettilo','lettiloBuy'],['unlatch','unlatchBuy'],['donttouch','donttouchBuy']]) {
           document.querySelector('[data-copy='+key+']').href = '../buy/'+app+'/?lang='+language;
           document.querySelector('#'+app+' .extra-info a').href = '../discover/'+app+'/'+(language==='en'?'':language+'/');
@@ -423,4 +424,3 @@
   </script>
 </body>
 </html>
-
