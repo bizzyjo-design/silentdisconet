@@ -51,7 +51,13 @@
   const normalise = v => {const s=String(v||'').toLowerCase().split('-')[0];return s==='nb'||s==='nn'?'no':s;};
   const clean = v => String(v||'').toLowerCase().replace(/[^a-z0-9._-]/g,'').slice(0,80);
   function language(url, rendered, browser) {
-    const requested=normalise(new URL(url).searchParams.get('lang'));
+    const page=new URL(url);
+    // Fixed-language information pages follow their actual rendered language.
+    if (/\/silentdisconet\/(discover\/|press\/?$)/.test(page.pathname)) {
+      const fixed=normalise(rendered);
+      return copy[fixed]?fixed:'en';
+    }
+    const requested=normalise(page.searchParams.get('lang'));
     if (copy[requested]) return requested;
     const shown=normalise(rendered), detected=normalise(browser);
     if (shown==='en' && ['pt','sv','no','da','fi'].includes(detected)) return detected;
@@ -77,9 +83,11 @@
     const u=new URL(href,base),here=new URL(base);
     if(u.origin===here.origin && u.pathname===here.pathname && u.hash && u.search===here.search)return href;
     const match=u.pathname.match(/\/buy\/(lettilo|unlatch|donttouch)\/?$/);
-    const internal=u.origin===here.origin && (match || /\/silentdisconet\/(apps|lettilo)\/?$/.test(u.pathname));
+    const info=/\/silentdisconet\/(discover\/|press\/?$)/.test(u.pathname);
+    const internal=u.origin===here.origin && (match || info || /\/silentdisconet\/(apps|lettilo)\/?$/.test(u.pathname));
     if(internal) {
-      u.searchParams.set('lang',lang);
+      // A language-specific information link keeps its destination path.
+      if(!info)u.searchParams.set('lang',lang);
       keys.forEach(k=>{if(ctx[k])u.searchParams.set(k,ctx[k]);});
       u.searchParams.delete('s');u.searchParams.delete('c');
       return u.href;
