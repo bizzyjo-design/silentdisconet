@@ -51,6 +51,7 @@
     .lettilo h2,.unlatch h2 { font-family: Georgia,serif; letter-spacing: .05em; }
     .card .requirement { font-size: .76rem; color: #bfb6c2; margin-top: 10px; margin-bottom: 0; text-align: center; }
     details { margin-top: 18px; padding-top: 15px; border-top: 1px solid #ffffff24; }
+    #lettilo details[hidden] { display: none !important; }
     summary { min-height: 34px; padding-bottom: 4px; color: #e9e4ed; font-size: .82rem; font-weight: 650; cursor: pointer; }
     .film { margin: 14px 0 0; }
     video { display: block; width: 100%; max-width: 280px; aspect-ratio: 9 / 16; max-height: 500px; margin: 0 auto; background: #08080b; border-radius: 12px; }
@@ -365,6 +366,22 @@
           video.load();
         }
       }
+      // Only the Dutch V6 LETTILO film is currently approved for its own language.
+      function updateLettiloVideoVisibility(language) {
+        const details = document.querySelector('#lettilo details');
+        const video = details.querySelector('video');
+        const showDutchFilm = language === 'nl';
+        details.hidden = !showDutchFilm;
+        if (!showDutchFilm) {
+          details.open = false;
+          video.pause();
+          if (video.hasAttribute('src')) {
+            video.removeAttribute('src');
+            video.preload = 'none';
+            video.load();
+          }
+        }
+      }
       function setLanguage(language, updateUrl = false) {
         if (!supportedLanguages.includes(language)) language = 'en';
         const translations = dictionaries[language];
@@ -378,6 +395,7 @@
           document.querySelector('#'+app+' .extra-info a').href = '../discover/'+app+'/'+(language==='en'?'':language+'/');
         }
         updateUnlatchVideo(language);
+        updateLettiloVideoVisibility(language);
         if (updateUrl) {
           const url = new URL(location.href);
           url.searchParams.set('lang', language);
@@ -391,6 +409,7 @@
       document.querySelectorAll('details').forEach(details => {
         details.addEventListener('toggle', () => {
           const video = details.querySelector('video');
+          if (details.hidden) return;
           if (details.open && !video.getAttribute('src')) {
             video.src = video.dataset.src;
             video.preload = 'metadata';
