@@ -345,6 +345,12 @@
       labelNodes.forEach(node => { dutch[node.dataset.label] = node.getAttribute('aria-label'); });
       const dictionaries = { nl: dutch, en: english, ...additionalLanguages };
       const supportedLanguages = ['nl', 'en', 'de', 'fr', 'es'];
+      const extraLettiloLanguages = ['pt','sv','no','da','fi'];
+      const normaliseLanguage = value => { const code = (value || '').toLowerCase().split(/[-_]/)[0]; return code === 'nb' || code === 'nn' ? 'no' : code; };
+      function initialLanguages(requested, browser) {
+        const preferred = supportedLanguages.includes(requested) || extraLettiloLanguages.includes(requested) ? requested : browser;
+        return { hub: supportedLanguages.includes(preferred) ? preferred : 'en', lettilo: extraLettiloLanguages.includes(preferred) ? preferred : supportedLanguages.includes(preferred) ? preferred : 'en' };
+      }
       const unlatchVideos = {
         nl: 'https://static.metricool.com/video/6046543/202611/f42467ddc7414e06.mp4',
         en: 'https://static.metricool.com/planner/202611/7737402-file-15265261129579411366.mp4',
@@ -394,14 +400,15 @@
         copyNodes.forEach(node => { node.textContent = translations[node.dataset.copy] || dutch[node.dataset.copy]; });
         labelNodes.forEach(node => { node.setAttribute('aria-label', translations[node.dataset.label] || dutch[node.dataset.label]); });
         document.querySelectorAll('[data-lang]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === language)));
-        const localTrial = !updateUrl && language === 'en' && !supportedLanguages.includes(requestedLanguage) && ['pt','sv','nb','no','nn','da','fi'].includes(browserLanguage) ? browserLanguage : language;
+        const localTrial = !updateUrl && language === initial.hub ? initial.lettilo : language;
         document.querySelector('[data-copy=lettiloTry]').href = '../lettilo/?lang=' + localTrial;
         for (const [app,key] of [['lettilo','lettiloBuy'],['unlatch','unlatchBuy'],['donttouch','donttouchBuy']]) {
-          document.querySelector('[data-copy='+key+']').href = '../buy/'+app+'/?lang='+language;
+          document.querySelector('[data-copy='+key+']').href = '../buy/'+app+'/?lang='+(app === 'lettilo' ? localTrial : language);
           const detailsLink = document.querySelector('#'+app+' .extra-info a');
           const label = {nl:'Meer over',en:'More about',fr:'En savoir plus sur',de:'Mehr über',es:'Más información sobre'};
           detailsLink.textContent = label[language]+' '+({lettilo:'LETTILO',unlatch:'UNLATCH',donttouch:'DON’T TOUCH'})[app];
-          detailsLink.href = '../discover/'+app+'/'+(language==='en'?'':language+'/');
+          const detailLanguage = app === 'lettilo' ? localTrial : language;
+          detailsLink.href = '../discover/'+app+'/'+(detailLanguage==='en'?'':detailLanguage+'/');
         }
         updateUnlatchVideo(language);
         updateDutchFilmVisibility(language);
@@ -412,9 +419,10 @@
         }
       }
       document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang, true)));
-      const requestedLanguage = new URLSearchParams(location.search).get('lang');
-      const browserLanguage = (navigator.language || 'en').toLowerCase().split('-')[0];
-      setLanguage(supportedLanguages.includes(requestedLanguage) ? requestedLanguage : (supportedLanguages.includes(browserLanguage) ? browserLanguage : 'en'));
+      const requestedLanguage = normaliseLanguage(new URLSearchParams(location.search).get('lang'));
+      const browserLanguage = normaliseLanguage(navigator.language || 'en');
+      const initial = initialLanguages(requestedLanguage, browserLanguage);
+      setLanguage(initial.hub);
       document.querySelectorAll('details').forEach(details => {
         details.addEventListener('toggle', () => {
           const video = details.querySelector('video');

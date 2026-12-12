@@ -9,7 +9,7 @@
     const language = api.language(root.location.href, doc.documentElement.lang, root.navigator.language);
     const context = api.context(root.location.href, doc.referrer);
     const quick = doc.querySelector('[data-purchase-title]');
-    if (quick) quick.textContent = api.copy[language][0];
+    if (quick) quick.textContent = (api.copy[doc.documentElement.lang] || api.copy[language])[0];
     const direct = doc.getElementById('directBuy');
     if (direct) direct.textContent = api.copy[language][1];
     doc.querySelectorAll('a[href]').forEach(a => {
@@ -87,7 +87,7 @@
     const internal=u.origin===here.origin && (match || info || /\/silentdisconet\/(apps|lettilo)\/?$/.test(u.pathname));
     if(internal) {
       // A language-specific information link keeps its destination path.
-      if(!info)u.searchParams.set('lang',lang);
+      if(!info)u.searchParams.set('lang',match && match[1]!=='lettilo' && !['nl','en','de','fr','es'].includes(lang) ? 'en' : lang);
       keys.forEach(k=>{if(ctx[k])u.searchParams.set(k,ctx[k]);});
       u.searchParams.delete('s');u.searchParams.delete('c');
       return u.href;
