@@ -699,7 +699,7 @@ function receiveStart(startAt,endAt){
  let lastCountSound=null;busy=true;active=false;gameEndAt=endAt;show("countdown");
  clearInterval(countdownInterval);
  const tick=()=>{const left=startAt-Date.now();if(left<=0){clearInterval(countdownInterval);goSound();startActive();return}const n=Math.max(1,Math.ceil(left/1000));$("countdown").textContent=n;if(n!==lastCountSound&&n<=3){lastCountSound=n;countSound(n)}};
- tick();countdownInterval=setInterval(tick,50);
+ countdownInterval=setInterval(tick,50);tick();
 }
 function startActive(){
  if(Date.now()>=gameEndAt){finishSuccessIfHost();return}
